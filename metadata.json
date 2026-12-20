@@ -1,0 +1,6 @@
+{
+  "name": "VoxGen AI",
+  "description": "Voice-to-Visual Content Generation Assistant. Convert voice or text into structured cinematic scripts and AI-generated imagery.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
